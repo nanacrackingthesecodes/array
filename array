@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // task 1
+    // srand(time(NULL));
+    // const int n = 10;
+    // int arr[n];
+    // for (int i = 0; i < n; i++) {
+    //     arr[i] = rand() % 100;
+    //     cout << arr[i] << " ";
+    // }
+    // cout << endl;
+    // int min = arr[0], max = arr[0];
+    // for (int i = 1; i < n; i++) {
+    //     if (arr[i] < min) min = arr[i];
+    //     if (arr[i] > max) max = arr[i];
+    // }
+    // cout  << "minimum: " << min << endl;
+    // cout << "maximum: " << max << endl;
+    // task 2
+    // srand(time(NULL));
+    // const int n = 10;
+    // int arr[n];
+    // int a,b,sum = 0;
+    // cout << "enter start of range: ";
+    // cin >> a;
+    // cout << "enter end of range: ";
+    // cin >> b;
+    // cout << "\narray: ";
+    // for (int i = 0; i < n; i++) {
+    //     arr[i] = a + rand() % (b - a);
+    //     cout << arr[i] << " ";
+    //     sum += arr[i];
+    // }
+    // cout << "\nsum of all elements: " << sum;
+}
